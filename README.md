@@ -166,3 +166,5 @@ MIT - see [LICENSE](LICENSE).
 ---
 
 If you want the complete audit-and-repair toolkit with XML patching and a recalculation proof, the paid kit ($29) is available here: https://4622128285302.gumroad.com/l/excel-formula-audit-repair-kit
+
+More small local-first tools from the same maker are on Apify: https://apify.com/richasheet/listing-image-ai-auditor
