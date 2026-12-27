@@ -168,3 +168,5 @@ MIT - see [LICENSE](LICENSE).
 If you want the complete audit-and-repair toolkit with XML patching and a recalculation proof, the paid kit ($29) is available here: https://4622128285302.gumroad.com/l/excel-formula-audit-repair-kit
 
 More small local-first tools from the same maker are on Apify: https://apify.com/richasheet/listing-image-ai-auditor
+
+More from the same maker on the product-image side: **Listing Image Spec Validator API** on Zyla API Hub (API ID 17601) — https://zylalabs.com/api-marketplace/visual+recognition+%26+imaging/listing+image+spec+validator+api/17601 — and a guide to Amazon, Etsy, Shopify, Gumroad and SmartStore image specs: https://dev.to/richasheet/product-image-specs-for-amazon-etsy-shopify-gumroad-and-smartstore-the-traps-thresholds-and-a-2cf7
